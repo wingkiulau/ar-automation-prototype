@@ -1,0 +1,19 @@
+invoice_id,client_name,amount,date_issued,due_date,days_overdue,payment_history,contact_email
+INV-1001,City General Hospital,128500.00,2025-11-01,2025-12-01,212,chronic-late,billing@citygeneralhospital.com
+INV-1002,Northeast Radiology Group,34200.00,2025-12-15,2026-01-14,168,late-once,ar@neradiology.com
+INV-1003,Pacific Elder Care,89750.00,2025-12-01,2025-12-31,182,disputed,accounts@pacificeldercare.com
+INV-1004,Midwest Surgical Partners,12400.00,2026-01-10,2026-02-09,142,on-time,finance@mwsurgical.com
+INV-1005,Valley Orthopedic Center,67300.00,2026-02-01,2026-03-02,121,chronic-late,billing@valleyortho.com
+INV-1006,Coastal Rehabilitation LLC,8950.00,2026-02-15,2026-03-17,106,late-once,ar@coastalrehab.com
+INV-1007,Summit Behavioral Health,22100.00,2026-03-01,2026-03-31,92,on-time,billing@summitbh.com
+INV-1008,Lakeview Family Practice,5600.00,2026-03-15,2026-04-14,78,on-time,admin@lakeviewfp.com
+INV-1009,Tri-County Medical Group,41800.00,2026-04-01,2026-05-01,61,chronic-late,ar@tricountymed.com
+INV-1010,Oakridge Home Health,18200.00,2026-04-15,2026-05-15,47,late-once,billing@oakridgehh.com
+INV-1011,Northern Spine Institute,55000.00,2026-04-20,2026-05-20,42,disputed,finance@northspine.com
+INV-1012,Sunrise Pediatrics,9800.00,2026-05-01,2026-05-31,31,on-time,ap@sunrisepeds.com
+INV-1013,Central Cardiology Associates,28400.00,2026-05-10,2026-06-09,22,late-once,billing@centralcardio.com
+INV-1014,Riverdale Oncology Group,73200.00,2026-05-15,2026-06-14,17,on-time,ar@riverdaleoncology.com
+INV-1015,Blue Ridge Physical Therapy,3200.00,2026-05-20,2026-06-19,12,on-time,admin@blueridgept.com
+INV-1016,Horizon Dialysis Centers,44500.00,2026-05-25,2026-06-24,7,late-once,finance@horizondialysis.com
+INV-1017,Appalachian Rural Health,6750.00,2026-06-01,2026-06-30,1,on-time,billing@appalachianhealth.com
+INV-1018,Metro Urgent Care Network,19600.00,2026-05-28,2026-06-27,4,chronic-late,ar@metrourgentcare.com
